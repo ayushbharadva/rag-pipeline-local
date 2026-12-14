@@ -10,6 +10,8 @@
 # Once onnxruntime supports 3.15, you can drop the second step and add chromadb here.
 
 sentence-transformers>=6.3
+openai>=3.68
+python-dotenv>=1.2
 # chromadb's dependencies, minus onnxruntime:
 build>=1.0.3
 pydantic>=2.0
